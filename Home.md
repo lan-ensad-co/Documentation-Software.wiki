@@ -4,5 +4,6 @@ Here you will find all documentation on software available at ensad, mostly free
 
 - Cura
 - [Inkscape](https://github.com/lan-ensad-co/Documentation-Software/wiki/Inkscape)
+- Blender
 
 Feel free to add pages about tools you used, and don't forget to add the link on the homepage.
