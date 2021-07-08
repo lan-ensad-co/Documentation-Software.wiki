@@ -7,3 +7,7 @@
 5. Dans tools library choisir l’outil (cône, cylindre)
 6. Gestion de l’area (en particulier du volume, donc de la hauteur). Pour définir l’aire (extension > gcode tools > area) il faut au préalable avoir sélectionné les chemins avec l’outil de sélection des points de contrôle.
 7. Enfin, toujours en sélectionnant les points de contrôle, dans gcode tools > path to gcode, bien vérifier le nom du fichier de destination et exporter le gcode.
+
+Astuce : avant d’effectuer le raccord, le mieux est d’ouvrir le motif. On dégroupe tout, on transforme les objets en chemins et on efface les points de contrôle créés à la construction. 
+
+## Tutoriel d'utilisation du module de broderie numérique ##
